@@ -17,8 +17,8 @@ nat_rt_name = "private-rt"
 
 ami           = "ami-098e39bafa7e7303d"
 instance_type = "t3.micro"
-key_name      = "north"
+key_name      = "sayali-key"
 
 
 
-db_password = "sakshu27"
+db_password = "sayali123"
